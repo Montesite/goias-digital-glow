@@ -1,5 +1,6 @@
 import { Target, Eye, Heart } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import aboutTeam from "@/assets/about-team.jpg";
 
 const About = () => {
   const values = [
@@ -30,6 +31,14 @@ const About = () => {
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Conheça os valores que guiam nosso trabalho e nosso compromisso com a excelência
           </p>
+        </div>
+
+        <div className="mb-16 max-w-5xl mx-auto">
+          <img 
+            src={aboutTeam} 
+            alt="Equipe de contadores em reunião profissional" 
+            className="w-full h-[400px] object-cover rounded-2xl shadow-lg"
+          />
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
