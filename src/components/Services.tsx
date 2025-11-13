@@ -1,5 +1,8 @@
 import { FileText, Calculator, Users, TrendingUp, Shield, ClipboardCheck } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import serviceTax from "@/assets/service-tax.jpg";
+import serviceConsulting from "@/assets/service-consulting.jpg";
+import servicePartnership from "@/assets/service-partnership.jpg";
 
 const Services = () => {
   const services = [
@@ -7,31 +10,37 @@ const Services = () => {
       icon: FileText,
       title: "Contabilidade empresarial",
       description: "Gestão completa da contabilidade da sua empresa com segurança e conformidade fiscal.",
+      image: null,
     },
     {
       icon: Calculator,
       title: "Consultoria tributária",
       description: "Planejamento tributário eficiente para reduzir custos e maximizar resultados.",
+      image: serviceTax,
     },
     {
       icon: Users,
       title: "Departamento pessoal",
       description: "Gestão de folha de pagamento, encargos trabalhistas e benefícios.",
+      image: null,
     },
     {
       icon: TrendingUp,
       title: "Consultoria financeira",
       description: "Análise e planejamento financeiro para crescimento sustentável do seu negócio.",
+      image: serviceConsulting,
     },
     {
       icon: Shield,
       title: "Compliance e auditoria",
       description: "Garantia de conformidade legal e revisão de processos contábeis.",
+      image: null,
     },
     {
       icon: ClipboardCheck,
       title: "Abertura de empresas",
       description: "Suporte completo para abertura e legalização do seu negócio.",
+      image: servicePartnership,
     },
   ];
 
@@ -51,9 +60,18 @@ const Services = () => {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1 animate-fade-in"
+              className="border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1 animate-fade-in overflow-hidden"
               style={{ animationDelay: `${index * 100}ms` }}
             >
+              {service.image && (
+                <div className="h-48 overflow-hidden">
+                  <img 
+                    src={service.image} 
+                    alt={service.title}
+                    className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                  />
+                </div>
+              )}
               <CardContent className="pt-6 space-y-4">
                 <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center">
                   <service.icon className="h-7 w-7 text-primary" />
