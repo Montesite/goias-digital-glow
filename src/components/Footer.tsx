@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, Instagram, Clock } from "lucide-react";
+import logo from "@/assets/logo-white.png";
 
 const Footer = () => {
   const scrollToSection = (id: string) => {
@@ -20,11 +21,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Sobre */}
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-primary-foreground/10 rounded-lg flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">GC</span>
-              </div>
-              <span className="font-bold text-lg">Goiás Contadores</span>
+            <div className="mb-4">
+              <img src={logo} alt="Goiás Contadores" className="h-16 w-auto" />
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
               Soluções contábeis e administrativas com honestidade, responsabilidade e profissionalismo.
